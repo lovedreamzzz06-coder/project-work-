@@ -1,8 +1,9 @@
-
+<!DOCTYPE html>
 <html lang="uk">
   <head>
     <meta charset="UTF-8">
     <title>Моє портфоліо</title>
+
     <style>
       body {
         margin: 0;
@@ -48,6 +49,29 @@
         line-height: 70px;
       }
 
+      .profile {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        margin-top: 40px;
+      }
+
+      .photo {
+        width: 45%;
+        height: 600px;
+        object-fit: cover;
+      }
+
+      .info {
+        width: 45%;
+        color: white;
+        font-size: 20px;
+      }
+
+      .info li {
+        margin-bottom: 35px;
+      }
+
       .footer {
         background: lightblue;
         height: 60px;
@@ -66,11 +90,29 @@
     <div class="header">Портфоліо</div>
 
     <div class="main">
+
       <div class="blocks">
         <div class="block">Головна</div>
         <div class="block">Хобі</div>
         <div class="block">Мої цілі</div>
       </div>
+
+      <div class="profile">
+
+        <img class="photo" src="file_000000001ab08210ae50a3b0180e02ef.png" alt="Моє фото">
+
+        <div class="info">
+          <ol>
+            <li>Мене звати Іллюша Костянтин.</li>
+            <li>Я учень 11 класу.</li>
+            <li>Навчаюся в лінгвістичному класі.</li>
+            <li>Мої захоплення — волейбол, спорт та комп'ютерні ігри.</li>
+            <li>Зараз готуюся до НМТ.</li>
+          </ol>
+        </div>
+
+      </div>
+
     </div>
 
     <div class="footer">
