@@ -1,1 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <title>Мої хобі</title>
 
+    <style>
+      body {
+        margin: 0;
+        background: black;
+        font-family: Arial, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .header {
+        background: lightblue;
+        height: 120px;
+        width: 100%;
+        text-align: center;
+        font-family: Georgia, serif;
+        font-size: 42px;
+        font-weight: bold;
+        color: darkblue;
+        line-height: 120px;
+      }
+
+      .main {
+        min-height: 500px;
+        padding: 20px;
+        flex: 1;
+      }
+
+      .blocks {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: nowrap;
+      }
+
+      .block {
+        background: navy;
+        height: 70px;
+        width: 30%;
+        text-align: center;
+        font-size: 20px;
+        color: white;
+        line-height: 70px;
+      }
+
+      .hobbies {
+        display: flex;
+        gap: 25px;
+        justify-content: center;
+        margin-top: 40px;
+      }
+
+      .hobby {
+        width: 30%;
+        color: white;
+        text-align: center;
+      }
+
+      .hobby img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+      }
+
+      .hobby h2 {
+        font-family: Georgia, serif;
+        font-size: 25px;
+        color: lightblue;
+      }
+
+      .hobby p {
+        font-size: 18px;
+        line-height: 1.5;
+        text-align: left;
+      }
+
+      .footer {
+        background: lightblue;
+        height: 60px;
+        width: 100%;
+        text-align: center;
+        font-size: 20px;
+        color: darkblue;
+        line-height: 60px;
+      }
+
+    </style>
+  </head>
+
+  <body>
+
+    <div class="header">Портфоліо</div>
+
+    <div class="main">
+
+      <div class="blocks">
+        <div class="block">Головна</div>
+        <div class="block">Хобі</div>
+        <div class="block">Мої цілі</div>
+      </div>
+
+      <div class="hobbies">
+
+        <div class="hobby">
+          <img src="volleyball.jpg" alt="Волейбол">
+
+          <h2>Волейбол</h2>
+
+          <p>
+            Я граю у волейбол із 5 класу на аматорському рівні.
+            Із 7 класу щороку брав участь у шкільних змаганнях.
+            Мені дуже сподобалося займатися цим видом спорту.
+            Також я люблю грати у волейбол у вільний час.
+          </p>
+        </div>
+
+        <div class="hobby">
+          <img src="football.jpg" alt="Футбол">
+
+          <h2>Футбол</h2>
+
+          <p>
+            Футболом я захоплююся ще з дитинства, приблизно з 4 років.
+            Із 2018 до 2022 року відвідував ДЮСШ у Ніжині.
+            Брав участь у різних турнірах, зокрема в турнірі Ярмоленка
+            в Чернігові у 2021 році.
+          </p>
+        </div>
+
+        <div class="hobby">
+          <img src="gym.jpg" alt="Спортивний зал">
+
+          <h2>Спортивний зал</h2>
+
+          <p>
+            Ще одне моє захоплення — відвідування спортивного залу.
+            Мені дуже подобається тренуватися, працювати над собою
+            та розвивати фізичну форму. Це заняття приносить мені
+            задоволення і допомагає підтримувати активний спосіб життя.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer">
+      2026@illushakosta
+    </div>
+
+  </body>
+</html>
